@@ -1,0 +1,5 @@
+# LANtern — who's on your network?
+PySide6>=6.6      # cross-platform desktop GUI (Windows + Linux)
+
+# The scanner (ping sweep + ARP + OUI + port probes) and the radar map are
+# pure Python standard library — no other dependencies.

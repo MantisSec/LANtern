@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="LANtern">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1a2e"/><stop offset="1" stop-color="#04070f"/>
+    </linearGradient>
+    <radialGradient id="sweep" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#35e0ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#35e0ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="g" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#bg)" stroke="#1c2b47" stroke-width="2"/>
+  <!-- radar rings -->
+  <g fill="none" stroke="#2a5a7a" stroke-width="2" opacity="0.8">
+    <circle cx="64" cy="64" r="16"/><circle cx="64" cy="64" r="30"/><circle cx="64" cy="64" r="44"/>
+  </g>
+  <!-- sweep wedge -->
+  <path d="M64 64 L64 18 A46 46 0 0 1 106 52 Z" fill="url(#sweep)"/>
+  <line x1="64" y1="64" x2="64" y2="18" stroke="#35e0ff" stroke-width="2.5" filter="url(#g)"/>
+  <!-- device blips -->
+  <circle cx="86" cy="40" r="4.5" fill="#3ad07f"/>
+  <circle cx="40" cy="52" r="4.5" fill="#ffb020"/>
+  <circle cx="82" cy="92" r="4.5" fill="#ff2b3d"/>
+  <!-- gateway core -->
+  <circle cx="64" cy="64" r="8" fill="#12100a" stroke="#c9a227" stroke-width="3"/>
+  <circle cx="64" cy="64" r="2.6" fill="#c9a227"/>
+</svg>
