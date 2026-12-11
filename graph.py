@@ -220,7 +220,7 @@ def build_html(devices, gateway, local_ip="", out_path=None):
     u = sum(1 for d in devs if getattr(d, "trust", "new") == "unknown")
 
     html = (_TEMPLATE
-            .replace("__DEVS__", json.dumps(dd))
+            .replace("__DEVS__", json.dumps(dd).replace("<", "\\u003c"))
             .replace("__ICON__", json.dumps(ICON))
             .replace("__GW_JS__", json.dumps(gateway))
             .replace("__GW__", _esc(gateway))
